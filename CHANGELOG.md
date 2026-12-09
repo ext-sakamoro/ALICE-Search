@@ -4,6 +4,9 @@ All notable changes to ALICE-Search will be documented in this file.
 
 ## [Unreleased]
 
+### Security
+- serde / serde_core / serde_derive を 1.0.229 から 1.0.230 へ (1.0.229 が取り下げられた、Cargo.lock、他の依存は動かしていない)
+
 ### Changed
 - CI: 公開文の検査 (`scripts/public_text.sh` / `.github/workflows/public-text.yml` / `scripts/test_public_text.py`) を ALICE-Audit の版にそろえ、検査器の pin を ALICE-Law a5824065 に上げた 枝の最初の push はその push が新しく公開する commit だけを読む
 - 依存: alice-text の要求を `"3"` にした (3.0.0、payload は alice-serial の bincode1 で byte は同じ、多言語表の map は順序付き) この crate は 3.0.0 で build と試験が通る (`text,analytics,db,cache`、149 件)
