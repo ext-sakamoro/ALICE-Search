@@ -9,6 +9,7 @@ All notable changes to ALICE-Search will be documented in this file.
 - serde / serde_core / serde_derive を 1.0.229 から 1.0.230 へ (1.0.229 が取り下げられた、Cargo.lock、他の依存は動かしていない)
 
 ### Changed
+- 依存: alice-text の要求を `>=3, <5` (既定の feature) にした 3.0.0 と 4.0.0 のどちらでも build できる (4.0.0 では既定の `codec` が圧縮の API を有効にする)
 - CI: 公開文の検査 (`scripts/public_text.sh` / `.github/workflows/public-text.yml` / `scripts/test_public_text.py`) を ALICE-Audit の版にそろえ、検査器の pin を ALICE-Law a5824065 に上げた 枝の最初の push はその push が新しく公開する commit だけを読む
 - 依存: alice-text の要求を `"3"` にした (3.0.0、payload は alice-serial の bincode1 で byte は同じ、多言語表の map は順序付き) この crate は 3.0.0 で build と試験が通る (`text,analytics,db,cache`、149 件)
 - 依存: alice-text の要求を `">=2.0.0, <4"` に広げる (ALICE-Text 3.0.0 への移行の橋、解決は 2 のまま) Text 3.0.0 は保存する payload を alice-serial の bincode1 で書き (byte は同じ)、多言語表の map を順序付きにする この crate は 3.0.0 で build と試験が通る (`text,analytics,db,cache`、149 件)
